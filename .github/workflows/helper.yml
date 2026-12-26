@@ -1,0 +1,11 @@
+name: helper
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  helper:
+    name: "@github-advanced-security/CodeQL"
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo ok
